@@ -1,0 +1,9 @@
+
+--- Transection History ---
+Amount withdrawn: Rs. 5500
+5000 Notes: 0
+1000 Notes: 0
+500 Notes: 11
+Remaining Balance: Rs. 993500.00
+Date: Mar  8 2025
+Time: 14:00:51
